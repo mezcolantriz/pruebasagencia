@@ -1,0 +1,159 @@
+.calendar-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-container h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.no-tours {
+  padding: 40px 20px;
+  text-align: center;
+  color: #999;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.tours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tour-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 15px;
+  background: #fafafa;
+  transition: box-shadow 0.3s;
+}
+
+.tour-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tour-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.tour-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.tour-date {
+  font-size: 13px;
+  color: #666;
+}
+
+.tour-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.assignments {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.assignment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px;
+  background: white;
+  border-radius: 4px;
+  border-left: 3px solid #667eea;
+  gap: 10px;
+}
+
+.assignment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.guide-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.guide-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.certificate-badge {
+  font-size: 16px;
+  cursor: help;
+  title: "Official Guide Certificate";
+}
+
+.guide-languages {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.language-flag {
+  font-size: 18px;
+  cursor: help;
+}
+
+.state-badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.assignment-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.assignment-actions button {
+  padding: 5px 10px;
+  font-size: 12px;
+  background: #667eea;
+}
+
+.state-select {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.confirmed-badge {
+  color: #4caf50;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.no-assignments {
+  padding: 15px;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  background: white;
+  border-radius: 4px;
+}

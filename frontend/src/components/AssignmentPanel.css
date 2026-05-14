@@ -1,0 +1,318 @@
+.assignment-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 20px;
+}
+
+.assignment-panel h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.assignment-panel h4 {
+  margin: 15px 0 10px 0;
+  font-size: 13px;
+  color: #667eea;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+}
+
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  background-color: white;
+}
+
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.form-group.checkbox label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+  font-weight: normal;
+  font-size: 13px;
+}
+
+.form-group.checkbox input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+/* Tour info card */
+.tour-info {
+  background: #f8f9ff;
+  border: 1px solid #e8eaf6;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 12px;
+}
+
+.info-row {
+  display: flex;
+  gap: 15px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Filters section */
+.filters-section {
+  background: #f0f4ff;
+  border: 1px solid #d4deff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.filter-group {
+  margin-bottom: 12px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  color: #333;
+}
+
+.filter-group.checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.filter-group.checkbox label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+  font-weight: normal;
+  font-size: 12px;
+}
+
+.filter-group.checkbox input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+/* Language filter buttons */
+.language-filter {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.lang-btn {
+  padding: 8px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 0.2s;
+  line-height: 1;
+  color: #333;
+}
+
+.lang-btn:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+}
+
+.lang-btn.active {
+  border-color: #667eea;
+  background: #667eea;
+  transform: scale(1.05);
+}
+
+.filter-info {
+  padding: 8px;
+  background: white;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.guides-count {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.no-guides {
+  color: #ff9800;
+  font-weight: 600;
+}
+
+.btn-assign {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-assign:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Available Guides Section */
+.available-guides-section {
+  margin: 15px 0;
+  padding: 15px;
+  background: #fff8e1;
+  border: 1px solid #ffe0b2;
+  border-radius: 6px;
+}
+
+.available-guides-section h4 {
+  margin: 0 0 12px 0;
+  padding: 0;
+  border: none;
+  font-size: 13px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.guides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.guide-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 120px;
+}
+
+.guide-card:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.15);
+}
+
+.guide-card.selected {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: #667eea;
+  color: white;
+}
+
+.guide-card-name {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.3;
+  word-break: break-word;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guide-card-langs {
+  font-size: 16px;
+  min-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.guide-card-cert {
+  font-size: 14px;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+.guide-card-select {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.05);
+  color: #666;
+}
+
+.guide-card.selected .guide-card-select {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .assignment-panel {
+    position: static;
+  }
+
+  .language-filter {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .guides-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .guides-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 8px;
+  }
+
+  .guide-card {
+    padding: 8px;
+    min-height: 110px;
+  }
+
+  .guide-card-name {
+    font-size: 11px;
+  }
+
+  .guide-card-langs {
+    font-size: 14px;
+  }
+}
